@@ -1,0 +1,9 @@
+[project]
+name = "youtube-summary"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "yt-dlp[default]",
+    "mlx-whisper; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "faster-whisper; sys_platform == 'linux' or sys_platform == 'win32'",
+]
